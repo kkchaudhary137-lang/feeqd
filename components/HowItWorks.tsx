@@ -4,7 +4,7 @@ import { Reveal } from './Reveal';
 
 export const HowItWorks: React.FC = () => {
   return (
-    <section id="how-it-works" className="w-full py-24 px-4 flex flex-col items-center bg-[#FDFDFD]">
+    <section id="how-it-works" className="w-full py-24 px-4 flex flex-col items-center">
       {/* Header */}
       <Reveal>
         <div className="flex flex-col items-center text-center mb-16 max-w-3xl mx-auto">

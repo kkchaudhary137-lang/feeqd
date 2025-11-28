@@ -13,11 +13,9 @@ export const BenefitsSection: React.FC = () => {
           </div>
           <h2 className="font-display font-black text-4xl md:text-6xl leading-tight mb-6">
             FINALLY, A CLEAR PATH<br />
-            <span className="inline-block relative">
+            <span className="decoration-brand-yellow inline-block relative">
               FROM FEEDBACK TO FEATURES
-              <svg className="absolute w-full h-3 -bottom-1 left-0 text-brand-yellow -z-10" viewBox="0 0 100 10" preserveAspectRatio="none">
-                 <path d="M0 5 Q 50 10 100 5" stroke="currentColor" strokeWidth="8" fill="none" />
-              </svg>
+              
             </span>
           </h2>
           <p className="font-sans text-gray-500 text-lg md:text-xl leading-relaxed">
